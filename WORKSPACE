@@ -154,9 +154,9 @@ http_archive(
 
 http_archive(
     name = "com_github_google_benchmark",
-    urls = ["https://github.com/google/benchmark/archive/0baacde3618ca617da95375e0af13ce1baadea47.zip"],
-    strip_prefix = "benchmark-0baacde3618ca617da95375e0af13ce1baadea47",
-    sha256 = "62e2f2e6d8a744d67e4bbc212fcfd06647080de4253c97ad5c6749e09faf2cb0",
+    urls = ["https://github.com/google/benchmark/archive/3f85d32dc103e6e75e0898b37232382c470cf1eb.zip"],
+    strip_prefix = "benchmark-3f85d32dc103e6e75e0898b37232382c470cf1eb",
+    sha256 = "e4a4d88be78fd5491ca65dac877290a72e0e380f9ec7a21bcf559839ca22c175",
 )
 
 http_archive(
