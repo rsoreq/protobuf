@@ -161,9 +161,9 @@ http_archive(
 
 http_archive(
     name = "com_google_googleapis",
-    urls = ["https://github.com/googleapis/googleapis/archive/d81d0b9e6993d6ab425dff4d7c3d05fb2e59fa57.zip"],
-    strip_prefix = "googleapis-d81d0b9e6993d6ab425dff4d7c3d05fb2e59fa57",
-    sha256 = "d986023c3d8d2e1b161e9361366669cac9fb97c2a07e656c2548aca389248bb4",
+    urls = ["https://github.com/googleapis/googleapis/archive/53f74ec4ed5e9398c6cf5d46bf1ce9f604a59d13.zip"],
+    strip_prefix = "googleapis-53f74ec4ed5e9398c6cf5d46bf1ce9f604a59d13",
+    sha256 = "5f35fc485c828717022e47b67abbc473ece0e7abbd35b04efcdbc91cdcf0f233",
     build_file = "//benchmarks:BUILD.googleapis",
     patch_cmds = ["find google -type f -name BUILD.bazel -delete"],
 )
